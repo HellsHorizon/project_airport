@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\airport\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F4EE519-D2F4-F096-5025-13427DD283E8}|airport\\airport.csproj|d:\\c#\\airport\\airport\\personnelform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F4EE519-D2F4-F096-5025-13427DD283E8}|airport\\airport.csproj|solutionrelative:airport\\personnelform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F4EE519-D2F4-F096-5025-13427DD283E8}|airport\\airport.csproj|d:\\c#\\airport\\airport\\personnelform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F4EE519-D2F4-F096-5025-13427DD283E8}|airport\\airport.csproj|solutionrelative:airport\\personnelform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F4EE519-D2F4-F096-5025-13427DD283E8}|airport\\airport.csproj|d:\\c#\\airport\\airport\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F4EE519-D2F4-F096-5025-13427DD283E8}|airport\\airport.csproj|solutionrelative:airport\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F4EE519-D2F4-F096-5025-13427DD283E8}|airport\\airport.csproj|d:\\c#\\airport\\airport\\airportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F4EE519-D2F4-F096-5025-13427DD283E8}|airport\\airport.csproj|solutionrelative:airport\\airportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonnelForm.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\airport\\airport\\PersonnelForm.Designer.cs",
+              "RelativeDocumentMoniker": "airport\\PersonnelForm.Designer.cs",
+              "ToolTip": "D:\\C#\\airport\\airport\\PersonnelForm.Designer.cs",
+              "RelativeToolTip": "airport\\PersonnelForm.Designer.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAUwE4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:50:51.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersonnelForm.cs",
+              "DocumentMoniker": "D:\\C#\\airport\\airport\\PersonnelForm.cs",
+              "RelativeDocumentMoniker": "airport\\PersonnelForm.cs",
+              "ToolTip": "D:\\C#\\airport\\airport\\PersonnelForm.cs",
+              "RelativeToolTip": "airport\\PersonnelForm.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:50:47.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AirportsForm.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\airport\\airport\\AirportsForm.Designer.cs",
+              "RelativeDocumentMoniker": "airport\\AirportsForm.Designer.cs",
+              "ToolTip": "D:\\C#\\airport\\airport\\AirportsForm.Designer.cs",
+              "RelativeToolTip": "airport\\AirportsForm.Designer.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAowIEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:02:44.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsForm.cs",
+              "DocumentMoniker": "D:\\C#\\airport\\airport\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "airport\\ReportsForm.cs",
+              "ToolTip": "D:\\C#\\airport\\airport\\ReportsForm.cs",
+              "RelativeToolTip": "airport\\ReportsForm.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAuwMwAAACoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T08:15:23.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1649,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
